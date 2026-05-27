@@ -5,6 +5,7 @@ Hanoi in kinds of languages.
 - c
 - c++
 - lua
+- zig
 - rust
 - java
 - bash
